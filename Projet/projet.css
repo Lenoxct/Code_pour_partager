@@ -1,0 +1,148 @@
+body {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+h1{
+    position: relative;
+    width: 50%;
+    margin-left: 10px;
+    font-size: 35px;
+    color: rgb(6, 0, 186);
+}
+
+header{
+    width: 100%;
+    background-color: white;
+    display: flex;
+    border: 1px solid rgb(230, 230, 230);
+    box-shadow: inset 2px 2px 2px rgb(222, 222, 222), inset -2px -2px 2px rgb(222, 222, 222);
+}
+
+footer{
+    position: relative;
+    bottom: 2%;
+    text-align: center;
+    block-size: 35px;
+}
+
+.liens_projetHtml{
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+a:hover{
+    color: rgb(76, 0, 255);
+    text-decoration: underline;
+}
+
+.bloc_pour_image{
+    background-image: url("cybersecurity.jpg");
+    height: 30vh;
+    background-size: cover;
+    background-attachment: fixed;
+}
+.titre_paragraphes{
+    font-size: 30px;
+    padding-left: 100px;
+}
+
+.table_en-tete{
+    position: sticky;
+    top: 3vh;
+    border-collapse: separate;
+    border-spacing: 5vh 0vh;
+}
+
+
+.separation_apres_image{
+    position: relative;
+    margin-top: 0vh;
+    border: 1px solid black;
+    width: 99.87%;
+    height: 34px;
+    text-align: center;
+    padding-top: 15px;
+    font-size: 20px;
+}
+
+.paragraphe{
+    text-align: center;
+}
+
+/*Utilisation de div*/
+.textes{
+    position: relative;
+    bottom: 2vh;
+    background-color: white;
+    border-block: 70px solid rgb(240, 240, 240);
+    border-left: 120px solid rgb(240, 240, 240);
+    border-right: 120px solid rgb(240, 240, 240);
+    box-shadow: 10px 0px 7px solid rgb(240, 240, 240), -10px 0px 7px solid rgb(240, 240, 240), 0px 10px 7px solid rgb(240, 240, 240), 0px -10px 7px solid rgb(240, 240, 240);
+}
+
+.textes p{
+    margin-left: 100px;
+    width: 70%;
+}
+
+.imageFlottante{
+    position: relative;
+    bottom: 2vh;
+    float: right;
+    border-radius: 100px;
+    margin-left: 0px;
+    box-shadow: 5px 5px 6px black;
+}
+
+.img_projets{
+    position: relative;
+    left: 15%;
+}
+
+.text_img_projets{
+    display: inline;
+    position: relative;
+    bottom: 15px
+}
+#text_img1_projets{
+    left: 18%;
+}
+#text_img2_projets{
+    position: relative;
+    left: 35%;
+}
+
+/*POUR LA PAGE CONTACT*/
+
+.tous_textes_contact{
+    position: relative;
+    background-color: white;
+    bottom: 2vh;
+    border-block: 70px solid rgb(240, 240, 240);
+    border-left: 120px solid rgb(240, 240, 240);
+    border-right: 120px solid rgb(240, 240, 240);
+    box-shadow: 10px 0px 7px solid rgb(240, 240, 240), -10px 0px 7px solid rgb(240, 240, 240), 0px 10px 7px solid rgb(240, 240, 240), 0px -10px 7px solid rgb(240, 240, 240);
+}
+
+.texte_contact{
+    text-align: center;
+    font-size: xx-large;
+}
+
+.lien_mail{
+    font-size: x-large;
+
+}
+
+.lien_mail:hover{
+    color: rgb(76, 0, 255);
+    text-decoration: underline;
+}
+
+/* C'est ce qui supprime les espaces blancs sur les côtés.*/
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;     /* S'assure qu'ils prennent toute la largeur */
+    height: 100%;    /* S'assure qu'ils prennent toute la hauteur */
+}
